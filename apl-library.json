@@ -1,20 +1,20 @@
 {
-  "name": "python_digitalocean",
-  "package": "python-digitalocean",
-  "version": "1.0.0",
-  "title": "مكتبة python_digitalocean — مكتبة digitalocean للغة APL للغة APL",
-  "description": "مكتبة digitalocean للغة APL. كلمات عربية للغة APL تلف حزمة digitalocean.",
-  "entry": "python_digitalocean_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-digitalocean"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_digitalocean"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_digitalocean"
+ "name": "python_digitalocean",
+ "package": "python-digitalocean",
+ "version": "1.0.0",
+ "title": "مكتبة python_digitalocean للغة APL",
+ "description": "مكتبة digitalocean للغة APL. كلمات عربية للغة APL تلف حزمة digitalocean.",
+ "entry": "python_digitalocean_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-digitalocean"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_digitalocean"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_digitalocean"
 }
